@@ -1,0 +1,605 @@
+{
+  "portrait-zeng-hao": {
+    "path": "assets/media/portrait-zeng-hao.webp",
+    "dimensions": [
+      1280,
+      960
+    ],
+    "bytes": 90150,
+    "source_file": "photo_2026-12-01_01-20-12.jpg"
+  },
+  "castlglide-hero": {
+    "path": "assets/media/castlglide-hero.webp",
+    "dimensions": [
+      1448,
+      1086
+    ],
+    "bytes": 87890,
+    "source_file": "09864364-0179-4330-8604-1c696aae5a82.png"
+  },
+  "castlglide-render-pair": {
+    "path": "assets/media/castlglide-render-pair.webp",
+    "dimensions": [
+      1456,
+      1080
+    ],
+    "bytes": 117612,
+    "source_file": "819f315a-7b53-4741-859b-7c7906b378ee.png"
+  },
+  "castlglide-study-01": {
+    "path": "assets/media/castlglide-study-01.webp",
+    "dimensions": [
+      721,
+      1280
+    ],
+    "bytes": 81242,
+    "source_file": "image (2).png"
+  },
+  "castlglide-test-01": {
+    "path": "assets/media/castlglide-test-01.webp",
+    "dimensions": [
+      1280,
+      1280
+    ],
+    "bytes": 138278,
+    "source_file": "image (3).png"
+  },
+  "castlglide-test-02": {
+    "path": "assets/media/castlglide-test-02.webp",
+    "dimensions": [
+      1280,
+      1280
+    ],
+    "bytes": 169056,
+    "source_file": "image (4).png"
+  },
+  "castlglide-test-03": {
+    "path": "assets/media/castlglide-test-03.webp",
+    "dimensions": [
+      1280,
+      1280
+    ],
+    "bytes": 131462,
+    "source_file": "image (5).png"
+  },
+  "castlglide-test-04": {
+    "path": "assets/media/castlglide-test-04.webp",
+    "dimensions": [
+      1280,
+      1280
+    ],
+    "bytes": 152968,
+    "source_file": "image (6).png"
+  },
+  "castlglide-test-05": {
+    "path": "assets/media/castlglide-test-05.webp",
+    "dimensions": [
+      1280,
+      1280
+    ],
+    "bytes": 77034,
+    "source_file": "image (7).png"
+  },
+  "castlglide-test-06": {
+    "path": "assets/media/castlglide-test-06.webp",
+    "dimensions": [
+      1280,
+      1280
+    ],
+    "bytes": 148954,
+    "source_file": "image (8).png"
+  },
+  "castlglide-test-07": {
+    "path": "assets/media/castlglide-test-07.webp",
+    "dimensions": [
+      1280,
+      1280
+    ],
+    "bytes": 255784,
+    "source_file": "image (9).png"
+  },
+  "castlglide-storage-test": {
+    "path": "assets/media/castlglide-storage-test.webp",
+    "dimensions": [
+      1448,
+      1086
+    ],
+    "bytes": 165900,
+    "source_file": "image (10).png"
+  },
+  "castlglide-in-use": {
+    "path": "assets/media/castlglide-in-use.webp",
+    "dimensions": [
+      1312,
+      1199
+    ],
+    "bytes": 146154,
+    "source_file": "image (11).png"
+  },
+  "castlglide-form-closed": {
+    "path": "assets/media/castlglide-form-closed.webp",
+    "dimensions": [
+      490,
+      840
+    ],
+    "bytes": 12824,
+    "source_file": "Untitled - August 20, 2026 at 15.39.20.png"
+  },
+  "castlglide-form-extended": {
+    "path": "assets/media/castlglide-form-extended.webp",
+    "dimensions": [
+      1114,
+      1116
+    ],
+    "bytes": 42666,
+    "source_file": "Untitled - August 20, 2026 at 15.38.57.png"
+  },
+  "castlglide-form-detail": {
+    "path": "assets/media/castlglide-form-detail.webp",
+    "dimensions": [
+      974,
+      1106
+    ],
+    "bytes": 32868,
+    "source_file": "Untitled - August 20, 2026 at 15.39.43.png"
+  },
+  "contour-hero": {
+    "path": "assets/media/contour-hero.webp",
+    "dimensions": [
+      1587,
+      883
+    ],
+    "bytes": 37336,
+    "source_file": "codex-clipboard-76086e69-79a5-4737-8eb8-5b49c938aa96.png"
+  },
+  "contour-inspiration-water": {
+    "path": "assets/media/contour-inspiration-water.webp",
+    "dimensions": [
+      540,
+      810
+    ],
+    "bytes": 62644,
+    "source_file": "image (16).png"
+  },
+  "contour-inspiration-wood": {
+    "path": "assets/media/contour-inspiration-wood.webp",
+    "dimensions": [
+      1024,
+      1024
+    ],
+    "bytes": 149042,
+    "source_file": "image (14).png"
+  },
+  "contour-inspiration-weave": {
+    "path": "assets/media/contour-inspiration-weave.webp",
+    "dimensions": [
+      1080,
+      1350
+    ],
+    "bytes": 553350,
+    "source_file": "image (13).png"
+  },
+  "contour-inspiration-drape": {
+    "path": "assets/media/contour-inspiration-drape.webp",
+    "dimensions": [
+      399,
+      600
+    ],
+    "bytes": 33912,
+    "source_file": "image (12).png"
+  },
+  "contour-inspiration-form": {
+    "path": "assets/media/contour-inspiration-form.webp",
+    "dimensions": [
+      810,
+      1215
+    ],
+    "bytes": 46220,
+    "source_file": "image (15).png"
+  },
+  "contour-inspiration-wave": {
+    "path": "assets/media/contour-inspiration-wave.webp",
+    "dimensions": [
+      736,
+      1308
+    ],
+    "bytes": 96468,
+    "source_file": "image (17).png"
+  },
+  "contour-sketches": {
+    "path": "assets/media/contour-sketches.webp",
+    "dimensions": [
+      1582,
+      886
+    ],
+    "bytes": 85870,
+    "source_file": "codex-clipboard-abf8d62c-013c-4eea-8955-af9a02306be7.png"
+  },
+  "contour-clip-use": {
+    "path": "assets/media/contour-clip-use.webp",
+    "dimensions": [
+      1536,
+      1024
+    ],
+    "bytes": 99170,
+    "source_file": "image (19).png"
+  },
+  "contour-fabrication": {
+    "path": "assets/media/contour-fabrication.webp",
+    "dimensions": [
+      1588,
+      715
+    ],
+    "bytes": 101110,
+    "source_file": "codex-clipboard-0e8bfe55-6266-474a-9081-d9783660336c.png"
+  },
+  "seraph-hero": {
+    "path": "assets/media/seraph-hero.webp",
+    "dimensions": [
+      1673,
+      931
+    ],
+    "bytes": 21596,
+    "source_file": "Sculpted White Paper Waves (1).avif"
+  },
+  "seraph-mannequin": {
+    "path": "assets/media/seraph-mannequin.webp",
+    "dimensions": [
+      1672,
+      941
+    ],
+    "bytes": 35336,
+    "source_file": "image (20).png"
+  },
+  "seraph-inspiration-01": {
+    "path": "assets/media/seraph-inspiration-01.webp",
+    "dimensions": [
+      736,
+      1104
+    ],
+    "bytes": 117606,
+    "source_file": "image (27).png"
+  },
+  "seraph-inspiration-02": {
+    "path": "assets/media/seraph-inspiration-02.webp",
+    "dimensions": [
+      736,
+      932
+    ],
+    "bytes": 40816,
+    "source_file": "image (26).png"
+  },
+  "seraph-inspiration-03": {
+    "path": "assets/media/seraph-inspiration-03.webp",
+    "dimensions": [
+      1200,
+      1200
+    ],
+    "bytes": 56492,
+    "source_file": "image (28).png"
+  },
+  "seraph-inspiration-04": {
+    "path": "assets/media/seraph-inspiration-04.webp",
+    "dimensions": [
+      800,
+      800
+    ],
+    "bytes": 100022,
+    "source_file": "image (22).png"
+  },
+  "seraph-inspiration-05": {
+    "path": "assets/media/seraph-inspiration-05.webp",
+    "dimensions": [
+      735,
+      980
+    ],
+    "bytes": 38472,
+    "source_file": "image (25).png"
+  },
+  "seraph-inspiration-06": {
+    "path": "assets/media/seraph-inspiration-06.webp",
+    "dimensions": [
+      736,
+      736
+    ],
+    "bytes": 23962,
+    "source_file": "image (23).png"
+  },
+  "seraph-inspiration-07": {
+    "path": "assets/media/seraph-inspiration-07.webp",
+    "dimensions": [
+      1200,
+      1600
+    ],
+    "bytes": 221826,
+    "source_file": "image (21).png"
+  },
+  "seraph-process-01": {
+    "path": "assets/media/seraph-process-01.webp",
+    "dimensions": [
+      1280,
+      1280
+    ],
+    "bytes": 154438,
+    "source_file": "image (31).png"
+  },
+  "seraph-process-02": {
+    "path": "assets/media/seraph-process-02.webp",
+    "dimensions": [
+      1280,
+      960
+    ],
+    "bytes": 167796,
+    "source_file": "image (30).png"
+  },
+  "seraph-process-03": {
+    "path": "assets/media/seraph-process-03.webp",
+    "dimensions": [
+      1280,
+      960
+    ],
+    "bytes": 106814,
+    "source_file": "image (29).png"
+  },
+  "seraph-process-04": {
+    "path": "assets/media/seraph-process-04.webp",
+    "dimensions": [
+      1280,
+      1280
+    ],
+    "bytes": 38684,
+    "source_file": "image (33).png"
+  },
+  "seraph-process-05": {
+    "path": "assets/media/seraph-process-05.webp",
+    "dimensions": [
+      960,
+      1280
+    ],
+    "bytes": 58872,
+    "source_file": "image (32).png"
+  },
+  "seraph-process-06": {
+    "path": "assets/media/seraph-process-06.webp",
+    "dimensions": [
+      1280,
+      1280
+    ],
+    "bytes": 208392,
+    "source_file": "image (34).png"
+  },
+  "seraph-final-01": {
+    "path": "assets/media/seraph-final-01.webp",
+    "dimensions": [
+      2400,
+      2400
+    ],
+    "bytes": 113558,
+    "source_file": "image (36).png"
+  },
+  "seraph-final-02": {
+    "path": "assets/media/seraph-final-02.webp",
+    "dimensions": [
+      2400,
+      2400
+    ],
+    "bytes": 123310,
+    "source_file": "image (35).png"
+  },
+  "arco-hero": {
+    "path": "assets/media/arco-hero.webp",
+    "dimensions": [
+      1675,
+      932
+    ],
+    "bytes": 115366,
+    "source_file": "Floating Ergonomic Backrest Showcase_edited (1).avif"
+  },
+  "arco-sketches": {
+    "path": "assets/media/arco-sketches.webp",
+    "dimensions": [
+      1672,
+      958
+    ],
+    "bytes": 125494,
+    "source_file": "codex-clipboard-3fc8787e-a346-4752-8a64-e02d3f574e54.png"
+  },
+  "arco-prototypes": {
+    "path": "assets/media/arco-prototypes.webp",
+    "dimensions": [
+      1074,
+      654
+    ],
+    "bytes": 58482,
+    "source_file": "codex-clipboard-010f4569-b6b2-4f2a-ba82-7ef136439c4c.png"
+  },
+  "arco-test-01": {
+    "path": "assets/media/arco-test-01.webp",
+    "dimensions": [
+      1247,
+      1663
+    ],
+    "bytes": 170702,
+    "source_file": "image (39).png"
+  },
+  "arco-test-02": {
+    "path": "assets/media/arco-test-02.webp",
+    "dimensions": [
+      1247,
+      1663
+    ],
+    "bytes": 150778,
+    "source_file": "image (40).png"
+  },
+  "arco-test-03": {
+    "path": "assets/media/arco-test-03.webp",
+    "dimensions": [
+      1247,
+      1663
+    ],
+    "bytes": 200306,
+    "source_file": "image (37).png"
+  },
+  "arco-test-04": {
+    "path": "assets/media/arco-test-04.webp",
+    "dimensions": [
+      1247,
+      1663
+    ],
+    "bytes": 195200,
+    "source_file": "image (38).png"
+  },
+  "castlglide-app-01": {
+    "path": "assets/media/castlglide-app-01.webp",
+    "dimensions": [
+      580,
+      1179
+    ],
+    "bytes": 53658,
+    "source_file": "Untitled - August 17, 2026 at 02.21.24.png"
+  },
+  "castlglide-app-02": {
+    "path": "assets/media/castlglide-app-02.webp",
+    "dimensions": [
+      580,
+      1179
+    ],
+    "bytes": 18104,
+    "source_file": "Untitled - August 17, 2026 at 02.21.24 (1).png"
+  },
+  "castlglide-app-03": {
+    "path": "assets/media/castlglide-app-03.webp",
+    "dimensions": [
+      580,
+      1179
+    ],
+    "bytes": 17310,
+    "source_file": "Untitled - August 17, 2026 at 02.21.24 (2).png"
+  },
+  "castlglide-app-04": {
+    "path": "assets/media/castlglide-app-04.webp",
+    "dimensions": [
+      580,
+      1179
+    ],
+    "bytes": 38368,
+    "source_file": "Untitled - August 17, 2026 at 02.21.24 (3).png"
+  },
+  "castlglide-app-05": {
+    "path": "assets/media/castlglide-app-05.webp",
+    "dimensions": [
+      580,
+      1179
+    ],
+    "bytes": 19648,
+    "source_file": "Untitled - August 17, 2026 at 02.21.24 (4).png"
+  },
+  "castlglide-app-06": {
+    "path": "assets/media/castlglide-app-06.webp",
+    "dimensions": [
+      580,
+      1179
+    ],
+    "bytes": 20574,
+    "source_file": "Untitled - August 17, 2026 at 02.21.24 (5).png"
+  },
+  "castlglide-app-07": {
+    "path": "assets/media/castlglide-app-07.webp",
+    "dimensions": [
+      580,
+      1179
+    ],
+    "bytes": 19224,
+    "source_file": "Untitled - August 17, 2026 at 02.21.24 (6).png"
+  },
+  "castlglide-app-08": {
+    "path": "assets/media/castlglide-app-08.webp",
+    "dimensions": [
+      580,
+      1179
+    ],
+    "bytes": 20464,
+    "source_file": "Untitled - August 17, 2026 at 02.21.24 (7).png"
+  },
+  "castlglide-app-09": {
+    "path": "assets/media/castlglide-app-09.webp",
+    "dimensions": [
+      580,
+      1179
+    ],
+    "bytes": 22706,
+    "source_file": "Untitled - August 17, 2026 at 02.21.24 (8).png"
+  },
+  "castlglide-app-10": {
+    "path": "assets/media/castlglide-app-10.webp",
+    "dimensions": [
+      580,
+      1179
+    ],
+    "bytes": 21118,
+    "source_file": "Untitled - August 17, 2026 at 02.21.24 (9).png"
+  },
+  "castlglide-ui-home": {
+    "path": "assets/media/castlglide-ui-home.webp",
+    "dimensions": [
+      950,
+      1656
+    ],
+    "bytes": 134360,
+    "source_file": "Firefly (10).png"
+  },
+  "castlglide-ui-adjustment": {
+    "path": "assets/media/castlglide-ui-adjustment.webp",
+    "dimensions": [
+      580,
+      1179
+    ],
+    "bytes": 28626,
+    "source_file": "Firefly (12).png"
+  },
+  "castlglide-ui-remote": {
+    "path": "assets/media/castlglide-ui-remote.webp",
+    "dimensions": [
+      580,
+      1179
+    ],
+    "bytes": 28958,
+    "source_file": "Firefly (14).png"
+  },
+  "castlglide-ui-castlglide": {
+    "path": "assets/media/castlglide-ui-castlglide.webp",
+    "dimensions": [
+      580,
+      1179
+    ],
+    "bytes": 54980,
+    "source_file": "Firefly (11).png"
+  },
+  "castlglide-ui-routines": {
+    "path": "assets/media/castlglide-ui-routines.webp",
+    "dimensions": [
+      614,
+      1246
+    ],
+    "bytes": 52100,
+    "source_file": "Firefly (13).png"
+  },
+  "arco-prototype-01": {
+    "path": "assets/media/arco-prototype-01.webp",
+    "dimensions": [
+      747,
+      1024
+    ],
+    "bytes": 57290,
+    "source_file": "image (41).png"
+  },
+  "arco-prototype-02": {
+    "path": "assets/media/arco-prototype-02.webp",
+    "dimensions": [
+      747,
+      1024
+    ],
+    "bytes": 87616,
+    "source_file": "image (42).png"
+  }
+}
